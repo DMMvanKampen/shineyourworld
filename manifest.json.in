@@ -1,0 +1,15 @@
+{
+    "name": "shineyourworld.diana",
+    "description": "Webshop of photos in different formats.",
+    "architecture": "$ENV{ARCH}",
+    "title": "Shine your World",
+    "hooks": {
+        "shineyourworld": {
+            "apparmor": "shineyourworld.apparmor",
+            "desktop":  "shineyourworld.desktop"
+        }
+    },
+    "version": "1.0.0",
+    "maintainer": "Diana van Kampen <shineyourmemories@outlook.com>",
+    "framework" : "$ENV{CLICK_FRAMEWORK}"
+}
